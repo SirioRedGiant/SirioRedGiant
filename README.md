@@ -12,7 +12,7 @@
 
 Ciao! Sono **Sirio Ghiringhelli**, un Full-Stack Web Developer nato a Milano, ma per ora residente a Sondrio.
 
-Dopo 10 anni di esperienza consolidata nella logistica e nel customer care, ho deciso di trasformare la mia passione per la tecnologia in una professione, applicandomi in autonomia tramite piattaforme online, come **Boot.dev**, e completando un Master intensivo in Full-Stack Web Development presso **Boolean**. 
+Dopo 11 anni di esperienza consolidata nella logistica e nel customer care, ho deciso di trasformare la mia passione per la tecnologia in una professione, applicandomi in autonomia tramite piattaforme online, come **Boot.dev**, e completando un Master intensivo in Full-Stack Web Development presso **Boolean**. 
 
 Il mio approccio unisce la precisione organizzativa e il problem-solving del mio background precedente alla mia vivace creatività ed alla mia famelica curiosità riguardo lo sviluppo software.
 
@@ -94,7 +94,7 @@ Il mio obiettivo?
 <div align="center">
   <details>
     <summary>
-      <img src="https://readme-typing-svg.herokuapp.com/?font=VT323&weight=400&size=24&pause=1000&color=00FFCC&center=true&vCenter=true&width=300&lines=▶+INCOMING+TRANSMISSION...;▶+CLICK+TO+OPEN+CHANNEL" alt="Incoming Transmission" style="cursor: pointer; border: 1px solid #00FFCC; padding: 10px; background-color: #091A17; border-radius: 5px;">
+      <strong>📡 INCOMING TRANSMISSION (141.12) · Clicca per aprire il Codec</strong>
     </summary>
     <br>
     <img src="codec.svg" alt="MGS Codec Call" width="100%">
