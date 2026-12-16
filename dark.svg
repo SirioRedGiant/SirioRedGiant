@@ -1,48 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1584 396" width="100%" height="auto">
   <defs>
-    <!-- Background & Grid -->
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#111315" />
       <stop offset="100%" stop-color="#0a0b0c" />
     </linearGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(244, 246, 248, 0.03)" stroke-width="1"/>
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(244, 246, 248, 0.035)" stroke-width="1"/>
     </pattern>
 
-    <!-- Text Gradients -->
+    <!-- Gradienti aggiornati (nessuna sfumatura troppo scura sulle lettere finali) -->
     <linearGradient id="gradOrange" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ffeed1" />
-      <stop offset="25%" stop-color="#ff9f1c" />
-      <stop offset="100%" stop-color="#994d00" />
-    </linearGradient>
-    <linearGradient id="gradCyan" x1="0%" y1="0%" x2="50%" y2="0%">
-      <stop offset="0%" stop-color="#e6fbff" />
-      <stop offset="25%" stop-color="#00d2ff" />
-      <stop offset="100%" stop-color="#003b66" />
-    </linearGradient>
-    <linearGradient id="gradSub" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ffffff" />
-      <stop offset="30%" stop-color="#8a99ad" />
-      <stop offset="100%" stop-color="#2a313d" />
+      <stop offset="18%" stop-color="#ffeed1" />
+      <stop offset="52%" stop-color="#ff9f1c" />
+      <stop offset="96%" stop-color="#e86a00" />
+    </linearGradient>
+    <linearGradient id="gradCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="18%" stop-color="#e6fbff" />
+      <stop offset="52%" stop-color="#00d2ff" />
+      <stop offset="96%" stop-color="#0095cc" />
     </linearGradient>
 
-    <!-- 3D Scene Gradients -->
     <radialGradient id="orbGrad" cx="35%" cy="35%" r="65%">
       <stop offset="0%" stop-color="#ffffff" />
-      <stop offset="50%" stop-color="#00d2ff" />
-      <stop offset="100%" stop-color="#007a99" />
+      <stop offset="55%" stop-color="#00d2ff" />
+      <stop offset="100%" stop-color="#005577" />
     </radialGradient>
     <radialGradient id="shadowGrad" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="rgba(56, 216, 252, 0.9)" />
-      <stop offset="40%" stop-color="rgba(56, 216, 252, 0.5)" />
+      <stop offset="45%" stop-color="rgba(56, 216, 252, 0.45)" />
       <stop offset="100%" stop-color="transparent" />
     </radialGradient>
-    <radialGradient id="bgGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="rgba(0, 210, 255, 0.15)" />
+    <!-- Venti solari contrapposti: Nana Bianca (sx) vs Gigante Rossa (dx) -->
+    <radialGradient id="windCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(0, 210, 255, 0.28)" />
+      <stop offset="60%" stop-color="rgba(0, 140, 255, 0.08)" />
+      <stop offset="100%" stop-color="transparent" />
+    </radialGradient>
+    <radialGradient id="windRed" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(255, 68, 28, 0.36)" />
+      <stop offset="55%" stop-color="rgba(255, 130, 30, 0.14)" />
       <stop offset="100%" stop-color="transparent" />
     </radialGradient>
 
-    <!-- Filters -->
     <filter id="orbGlow" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="10" result="blur" />
       <feMerge>
@@ -54,68 +55,49 @@
       <feDropShadow dx="-15" dy="15" stdDeviation="15" flood-color="#000" flood-opacity="0.9"/>
     </filter>
     <filter id="textGlow" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#00d2ff" flood-opacity="0.5"/>
+      <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#00d2ff" flood-opacity="0.4"/>
     </filter>
     <filter id="signatureGlow" x="-50%" y="-50%" width="200%" height="200%">
-      <!-- Bagliore interno -->
-      <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#00d2ff" flood-opacity="0.9"/>
-      <!-- Bagliore esterno ampio -->
-      <feDropShadow dx="0" dy="0" stdDeviation="20" flood-color="#00d2ff" flood-opacity="0.6"/>
-</filter>
+      <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#ffe8d6" flood-opacity="0.65"/>
+      <feDropShadow dx="0" dy="0" stdDeviation="14" flood-color="#ff410f" flood-opacity="0.9"/>
+      <feDropShadow dx="0" dy="0" stdDeviation="28" flood-color="#ff6919" flood-opacity="0.6"/>
+    </filter>
   </defs>
 
   <style>
-    /* Typography Fallbacks */
-    .title { font-family: 'Orbitron', 'Impact', 'Arial Black', sans-serif; font-size: 42px; font-weight: 800; letter-spacing: 1px; }
-    .subtitle { font-family: 'Exo 2', 'Segoe UI', 'Helvetica Neue', sans-serif; font-size: 19px; font-weight: 500; }
-    .signature { font-family: 'Brush Script MT', 'Snell Roundhand', 'Pacifico', cursive; font-size: 80px; fill: #ffffff; }
-    .sig-sub { font-family: 'Courier New', 'Consolas', monospace; font-size: 13px; fill: #00d2ff; letter-spacing: 5px; text-transform: uppercase; opacity: 0.9; }
+    .title { font-family: 'Orbitron', 'Impact', 'Arial Black', sans-serif; font-size: 42px; font-weight: 800; letter-spacing: 0.8px; }
+    .subtitle { font-family: 'Exo 2', 'Segoe UI', 'Helvetica Neue', sans-serif; font-size: 19px; font-weight: 500; fill: #9aa8ba; }
+    .signature { font-family: 'Brush Script MT', 'Segoe Script', 'Pacifico', cursive; font-size: 76px; fill: #ff6238; }
+    .sig-sub { font-family: 'Courier New', 'Consolas', monospace; font-size: 13px; fill: #ff9c6e; letter-spacing: 4px; text-transform: uppercase; font-weight: bold; }
   </style>
 
-  <!-- Base Background -->
   <rect width="100%" height="100%" fill="url(#bgGrad)" />
   <rect width="100%" height="100%" fill="url(#grid)" />
-  <circle cx="150" cy="50" r="300" fill="url(#bgGlow)" />
+  <ellipse cx="260" cy="180" rx="460" ry="260" fill="url(#windCyan)" />
+  <ellipse cx="1320" cy="280" rx="480" ry="280" fill="url(#windRed)" />
 
-  <!-- ===========
-       3D SCENE
-       =========== -->
   <g transform="translate(200, 220)">
-    
-    <!-- Isometric Platform -->
     <g transform="scale(1, 0.5) rotate(45)">
       <rect x="-70" y="-70" width="140" height="140" rx="20" fill="rgba(17, 19, 21, 0.5)" stroke="rgba(0, 210, 255, 0.2)" stroke-width="2" filter="url(#platformShadow)" />
       <rect x="-68" y="-68" width="136" height="136" rx="18" fill="none" stroke="rgba(255, 255, 255, 0.1)" stroke-width="1" />
-      
-      <!-- Soft Shadow / Pulse Light (Animazione Nativa SVG) -->
       <circle cx="0" cy="0" r="45" fill="url(#shadowGrad)">
-        <!-- Quando la sfera è giù (-40) la luce è larga (55). Quando è su (-70) la luce è stretta (30) -->
         <animate attributeName="r" values="80; 40; 80" dur="4s" repeatCount="indefinite" />
         <animate attributeName="opacity" values="0.4; 1; 0.4" dur="4s" repeatCount="indefinite" />
       </circle>
     </g>
-
-    <!--  Floating Orb (Animazione Nativa SVG) -->
     <circle cx="0" cy="0" r="25" fill="url(#orbGrad)" filter="url(#orbGlow)">
       <animateTransform attributeName="transform" type="translate" values="0 -30; 0 -80; 0 -30" dur="4s" repeatCount="indefinite" />
     </circle>
   </g>
 
-  <!-- ====================
-       MAIN CONTENT (TEXT)
-       ==================== -->
   <g transform="translate(380, 160)">
     <text x="0" y="0" class="title" fill="url(#gradOrange)">Architetture Full Stack.</text>
     <text x="0" y="55" class="title" fill="url(#gradCyan)" filter="url(#textGlow)">Visione Tridimensionale.</text>
-    <text x="0" y="105" class="subtitle" fill="url(#gradSub)">Costruisco il web solido di oggi, sognando gli spazi interattivi di domani.</text>
+    <text x="0" y="105" class="subtitle">Costruisco il web solido di oggi, sognando gli spazi interattivi di domani.</text>
   </g>
 
-  <!-- ============
-       SIGNATURE
-       =========== -->
-  <g transform="translate(1550, 280)">
+  <g transform="translate(1540, 295)">
     <text x="0" y="0" class="signature" text-anchor="end" filter="url(#signatureGlow)">Sirio Ghiringhelli</text>
-    <text x="0" y="40" class="sig-sub" text-anchor="end">Full Stack Web Developer</text>
+    <text x="0" y="38" class="sig-sub" text-anchor="end">Full Stack Web Developer</text>
   </g>
-
 </svg>
