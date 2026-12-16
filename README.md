@@ -94,7 +94,7 @@ Il mio obiettivo?
 <div align="center">
   <details>
     <summary>
-      <strong>📡 INCOMING TRANSMISSION (141.12) · Clicca per aprire il Codec</strong>
+      <strong>INCOMING TRANSMISSION (141.12) · Clicca per aprire il Codec</strong>
     </summary>
     <br>
     <img src="codec.svg" alt="MGS Codec Call" width="100%">
